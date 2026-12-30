@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>თბილისის ინტერაქტიული რუკა</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <div id="map"></div>
+    <aside class="sidebar">
+      <h1>თბილისის რუკა</h1>
+      <p class="subtitle">დააკლიკეთ მარკერს დეტალების სანახავად</p>
+      <div id="info-box" class="info-box">
+        <span id="place-category" class="badge">ინფორმაცია</span>
+        <h2 id="place-title">აირჩიეთ ადგილი</h2>
+        <p id="place-desc">რუკაზე მონიშნულ ნებისმიერ წერტილზე დაკლიკებით აქ გამოჩნდება მისი დასახელება და მოკლე აღწერა.</p>
+      </div>
+      <div class="legend">
+        <h3>ლეგენდა:</h3>
+        <div><span class="dot history"></span> ისტორიული ძეგლი</div>
+        <div><span class="dot park"></span> პარკი და ბუნება</div>
+        <div><span class="dot culture"></span> კულტურა და ხელოვნება</div>
+      </div>
+    </aside>
+  </div>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
